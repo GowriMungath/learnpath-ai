@@ -1,4 +1,159 @@
+# LearnPath AI - Git Ignore Rules
+
+# ============================================
+# CRITICAL: Never commit these!
+# ============================================
+
+# API Keys and Secrets
 .env
+*.env
+.env.*
+
+# ============================================
+# User Data (Personal & Private)
+# ============================================
+
+# All data files (learning paths, progress, sessions)
+data/*
+!data/.gitkeep
+
+# All log files
+logs/*
+!logs/.gitkeep
+
+# User profiles
+memory/profiles/*
+!memory/profiles/.gitkeep
+
+# Memory files (may contain personal data)
+memory/user_memory.json
+memory/test_memory.json
+
+# ============================================
+# Python
+# ============================================
+
+# Virtual Environment
 venv/
+env/
+ENV/
+.venv/
+
+# Python Cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / Packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================
+# IDEs and Editors
+# ============================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# Operating Systems
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ============================================
+# Temporary Files
+# ============================================
+
+# Test files
+test_*.json
+*_test.json
+
+# Temporary
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+
+# ============================================
+# Project Specific
+# ============================================
+
+# Jupyter Notebooks (if added later)
+.ipynb_checkpoints/
+*.ipynb
+
+# Database files (if migrated from JSON)
+*.db
+*.sqlite
+*.sqlite3
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
