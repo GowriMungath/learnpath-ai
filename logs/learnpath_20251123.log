@@ -1,0 +1,193 @@
+[2025-11-23 00:44:25] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session created: session_20251123_004425
+[2025-11-23 00:44:25] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: goal_analyzed
+[2025-11-23 00:44:25] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: curriculum_designed
+[2025-11-23 00:44:25] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session completed: session_20251123_004425
+[2025-11-23 00:44:41] INFO [learnpath_ai.log_agent_action:59] [MemoryBank] Preference stored: learning_style
+[2025-11-23 00:44:41] INFO [learnpath_ai.log_agent_action:59] [MemoryBank] Preference stored: preferred_time_commitment
+[2025-11-23 00:44:41] INFO [learnpath_ai.log_agent_action:59] [MemoryBank] Learning history updated
+[2025-11-23 00:44:41] INFO [learnpath_ai.log_agent_action:59] [MemoryBank] Learning history updated
+[2025-11-23 00:44:53] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: LearnPath AI initialized
+[2025-11-23 00:45:02] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session created: session_20251123_004502
+[2025-11-23 00:45:02] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Starting goal analysis
+[2025-11-23 00:45:07] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: goal_analyzed
+[2025-11-23 00:45:37] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Starting curriculum design
+[2025-11-23 00:45:37] INFO [learnpath_ai.log_agent_action:59] [CurriculumDesigner] Designing curriculum | Details: {'skill': 'Python'}
+[2025-11-23 00:45:37] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'Python', 'current_level': 'beginner'}
+[2025-11-23 00:45:37] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'Python', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'beginner', 'reasoning': 'Moderate complexity requiring consistent practice. Starting from beginner level'}
+[2025-11-23 00:45:37] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'Python', 'current_level': 'beginner'}
+[2025-11-23 00:45:37] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'Python', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'beginner', 'reasoning': 'Moderate complexity requiring consistent practice. Starting from beginner level'}
+[2025-11-23 00:45:37] ERROR [learnpath_ai.log_error:88] [ERROR] CurriculumDesigner: unsupported operand type(s) for /: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/Users/gowrimungath/Desktop/Capstone_Kaggle/learnpath-ai/main.py", line 172, in _design_curriculum
+    curriculum = self.curriculum_designer.design_curriculum(goal_data)
+  File "/Users/gowrimungath/Desktop/Capstone_Kaggle/learnpath-ai/agents/curriculum_designer.py", line 55, in design_curriculum
+    time_est = calculate_learning_time(
+        goal_data.get("skill", ""),
+        goal_data.get("level", "beginner"),
+        goal_data.get("time_commitment", 5)
+    )
+  File "/Users/gowrimungath/Desktop/Capstone_Kaggle/learnpath-ai/tools/time_calculator.py", line 65, in calculate_learning_time
+    weeks = total_hours / hours_per_week
+            ~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'float' and 'NoneType'
+[2025-11-23 01:17:59] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: LearnPath AI initialized
+[2025-11-23 01:18:03] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session created: session_20251123_011803
+[2025-11-23 01:18:03] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Starting goal analysis
+[2025-11-23 01:18:08] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: goal_analyzed
+[2025-11-23 01:18:38] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Starting curriculum design
+[2025-11-23 01:18:38] INFO [learnpath_ai.log_agent_action:59] [CurriculumDesigner] Designing curriculum | Details: {'skill': 'Python programming'}
+[2025-11-23 01:18:38] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'Python programming', 'current_level': 'beginner'}
+[2025-11-23 01:18:38] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'Python programming', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'beginner', 'reasoning': 'Moderate complexity requiring consistent practice. Starting from beginner level'}
+[2025-11-23 01:18:38] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'Python programming', 'current_level': 'beginner'}
+[2025-11-23 01:18:38] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'Python programming', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'beginner', 'reasoning': 'Moderate complexity requiring consistent practice. Starting from beginner level'}
+[2025-11-23 01:18:38] ERROR [learnpath_ai.log_error:88] [ERROR] CurriculumDesigner: unsupported operand type(s) for /: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/Users/gowrimungath/Desktop/Capstone_Kaggle/learnpath-ai/main.py", line 172, in _design_curriculum
+    curriculum = self.curriculum_designer.design_curriculum(goal_data)
+  File "/Users/gowrimungath/Desktop/Capstone_Kaggle/learnpath-ai/agents/curriculum_designer.py", line 55, in design_curriculum
+    time_est = calculate_learning_time(
+        goal_data.get("skill", ""),
+        goal_data.get("level", "beginner"),
+        goal_data.get("time_commitment", 5)
+    )
+  File "/Users/gowrimungath/Desktop/Capstone_Kaggle/learnpath-ai/tools/time_calculator.py", line 65, in calculate_learning_time
+    weeks = total_hours / hours_per_week
+            ~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for /: 'float' and 'NoneType'
+[2025-11-23 01:20:27] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: LearnPath AI initialized
+[2025-11-23 01:20:30] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session created: session_20251123_012030
+[2025-11-23 01:20:30] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Starting goal analysis
+[2025-11-23 01:20:36] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: goal_analyzed
+[2025-11-23 01:21:06] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Starting curriculum design
+[2025-11-23 01:21:06] INFO [learnpath_ai.log_agent_action:59] [CurriculumDesigner] Designing curriculum | Details: {'skill': 'Python Programming'}
+[2025-11-23 01:21:06] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'Python Programming', 'current_level': 'beginner'}
+[2025-11-23 01:21:06] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'Python Programming', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'beginner', 'reasoning': 'Moderate complexity requiring consistent practice. Starting from beginner level'}
+[2025-11-23 01:21:06] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'Python Programming', 'current_level': 'beginner'}
+[2025-11-23 01:21:06] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'Python Programming', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'beginner', 'reasoning': 'Moderate complexity requiring consistent practice. Starting from beginner level'}
+[2025-11-23 01:21:06] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] time_calculator called with inputs: {'skill': 'Python Programming', 'current_level': 'beginner', 'hours_per_week': 10}
+[2025-11-23 01:21:06] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] time_calculator returned: {'skill': 'Python Programming', 'difficulty_score': 2, 'current_level': 'beginner', 'hours_per_week': 10, 'total_hours_needed': 100.0, 'estimated_weeks': 10.0, 'estimated_months': 2.3, 'estimated_days': 70.0, 'pace': 'Aggressive (part-time)', 'milestones': {'25%': {'hours': 25.0, 'weeks': 2.5}, '50%': {'hours': 50.0, 'weeks': 5.0}, '75%': {'hours': 75.0, 'weeks': 7.5}, '100%': {'hours': 100.0, 'weeks': 10.0}}, 'completion_breakdown': {'daily_hours': 1.4, 'weekly_hours': 10, 'monthly_hours': 43.3}}
+[2025-11-23 01:21:44] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Curriculum designed: 7 modules
+[2025-11-23 01:21:44] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: curriculum_designed
+[2025-11-23 01:22:14] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Starting resource finding
+[2025-11-23 01:22:14] INFO [learnpath_ai.log_agent_action:59] [ResourceFinder] Finding resources | Details: {'module': 'Python Fundamentals'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Python for Beginners - Full Course', 'source': 'YouTube (freeCodeCamp)', 'type': 'video'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Python for Beginners - Full Course', 'source': 'YouTube (freeCodeCamp)', 'score': 9.5, 'quality_tier': 'Excellent', 'resource_type': 'video', 'factors': ['Reputable source (+2)', 'Good content type (+0.5)', 'Very recent (2023) (+1)', 'Quality indicators (1) (+0.5)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'The Python Tutorial', 'source': 'Python.org', 'type': 'documentation'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'The Python Tutorial', 'source': 'Python.org', 'score': 8.0, 'quality_tier': 'Excellent', 'resource_type': 'documentation', 'factors': ['Good content type (+0.5)', 'Very recent (2024) (+1)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Programming for Everybody (Getting Started with Python)', 'source': 'Coursera', 'type': 'course'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Programming for Everybody (Getting Started with Python)', 'source': 'Coursera', 'score': 10, 'quality_tier': 'Excellent', 'resource_type': 'course', 'factors': ['Reputable source (+2)', 'Comprehensive course format (+1.5)', 'Very recent (2023) (+1)', 'Includes practice exercises (+1)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Introduction to Python', 'source': 'Kaggle', 'type': 'course'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Introduction to Python', 'source': 'Kaggle', 'score': 9.0, 'quality_tier': 'Excellent', 'resource_type': 'course', 'factors': ['Comprehensive course format (+1.5)', 'Very recent (2023) (+1)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Python Crash Course, 3rd Edition', 'source': 'No Starch Press', 'type': 'book'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Python Crash Course, 3rd Edition', 'source': 'No Starch Press', 'score': 7.5, 'quality_tier': 'Good', 'resource_type': 'book', 'factors': ['Good content type (+0.5)', 'Very recent (2023) (+1)', 'Includes practice exercises (+1)'], 'recommendation': 'Worth considering'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Python Basics: A Practical Introduction to Python 3', 'source': 'Real Python', 'type': 'tutorial'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Python Basics: A Practical Introduction to Python 3', 'source': 'Real Python', 'score': 8.5, 'quality_tier': 'Excellent', 'resource_type': 'tutorial', 'factors': ['Practical tutorial format (+1)', 'Very recent (2024) (+1)', 'Quality indicators (2) (+0.5)', 'Includes practice exercises (+1)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Python 3 Tutorial for Beginners', 'source': 'YouTube (Programming with Mosh)', 'type': 'video'}
+[2025-11-23 01:22:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Python 3 Tutorial for Beginners', 'source': 'YouTube (Programming with Mosh)', 'score': 8.0, 'quality_tier': 'Excellent', 'resource_type': 'video', 'factors': ['Good content type (+0.5)', 'Very recent (2024) (+1)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:22:35] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Found 7 resources for Python Fundamentals
+[2025-11-23 01:22:35] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: resources_found
+[2025-11-23 01:23:05] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Starting schedule building
+[2025-11-23 01:23:05] INFO [learnpath_ai.log_agent_action:59] [ScheduleBuilder] Building schedule | Details: {'hours_per_week': 10}
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Schedule created: 5 sessions/week
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: schedule_created
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Initializing progress tracking
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_agent_action:59] [ProgressTracker] Initializing tracking | Details: {'skill': 'Python Programming'}
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Progress tracking initialized for Python Programming
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: tracking_initialized
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session completed: session_20251123_012030
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_agent_action:59] [MemoryBank] Preference stored: learning_style
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_agent_action:59] [MemoryBank] Preference stored: preferred_time_commitment
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_agent_action:59] [MemoryBank] Learning history updated
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_agent_action:59] [Orchestrator] Memory updated
+[2025-11-23 01:23:23] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Learning path creation completed
+[2025-11-23 01:25:07] INFO [learnpath_ai.log_agent_action:59] [UserProfile] New goal added: Python Programming
+[2025-11-23 01:25:07] INFO [learnpath_ai.log_agent_action:59] [UserProfile] New goal added: Data Science
+[2025-11-23 01:25:07] INFO [learnpath_ai.log_agent_action:59] [UserProfile] Achievement earned: First Module
+[2025-11-23 01:27:04] INFO [learnpath_ai.log_agent_action:59] [LearningPathStorage] Path saved: test_path_001
+[2025-11-23 01:27:04] INFO [learnpath_ai.log_agent_action:59] [LearningPathStorage] Path completed: test_path_001
+[2025-11-23 01:27:04] INFO [learnpath_ai.log_agent_action:59] [LearningPathStorage] Path exported: test_path_001
+[2025-11-23 01:27:50] INFO [learnpath_ai.log_agent_action:59] [LearningPathStorage] Path saved: test_path_001
+[2025-11-23 01:27:50] INFO [learnpath_ai.log_agent_action:59] [LearningPathStorage] Path completed: test_path_001
+[2025-11-23 01:27:50] INFO [learnpath_ai.log_agent_action:59] [LearningPathStorage] Path exported: test_path_001
+[2025-11-23 01:28:05] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Memory-enhanced orchestrator initialized for demo_user
+[2025-11-23 01:28:12] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session created: session_20251123_012812
+[2025-11-23 01:28:19] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: goal_analyzed
+[2025-11-23 01:28:49] INFO [learnpath_ai.log_agent_action:59] [CurriculumDesigner] Designing curriculum | Details: {'skill': 'React'}
+[2025-11-23 01:28:49] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'React', 'current_level': 'Not specified'}
+[2025-11-23 01:28:49] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'React', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'Not specified', 'reasoning': 'Moderate complexity requiring consistent practice'}
+[2025-11-23 01:28:49] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'React', 'current_level': 'Not specified'}
+[2025-11-23 01:28:49] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'React', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'Not specified', 'reasoning': 'Moderate complexity requiring consistent practice'}
+[2025-11-23 01:28:49] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] time_calculator called with inputs: {'skill': 'React', 'current_level': 'Not specified', 'hours_per_week': 10}
+[2025-11-23 01:28:49] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] time_calculator returned: {'skill': 'React', 'difficulty_score': 2, 'current_level': 'Not specified', 'hours_per_week': 10, 'total_hours_needed': 100.0, 'estimated_weeks': 10.0, 'estimated_months': 2.3, 'estimated_days': 70.0, 'pace': 'Aggressive (part-time)', 'milestones': {'25%': {'hours': 25.0, 'weeks': 2.5}, '50%': {'hours': 50.0, 'weeks': 5.0}, '75%': {'hours': 75.0, 'weeks': 7.5}, '100%': {'hours': 100.0, 'weeks': 10.0}}, 'completion_breakdown': {'daily_hours': 1.4, 'weekly_hours': 10, 'monthly_hours': 43.3}}
+[2025-11-23 01:29:37] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Curriculum designed: 8 modules
+[2025-11-23 01:29:37] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: curriculum_designed
+[2025-11-23 01:30:07] INFO [learnpath_ai.log_agent_action:59] [ResourceFinder] Finding resources | Details: {'module': 'React Fundamentals & Modern JavaScript'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Quick Start: Learn React', 'source': 'React.dev', 'type': 'documentation'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Quick Start: Learn React', 'source': 'React.dev', 'score': 8.0, 'quality_tier': 'Excellent', 'resource_type': 'documentation', 'factors': ['Good content type (+0.5)', 'Very recent (2024) (+1)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'React Course for Beginners – 2024 Tutorial', 'source': 'FreeCodeCamp (YouTube)', 'type': 'course'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'React Course for Beginners – 2024 Tutorial', 'source': 'FreeCodeCamp (YouTube)', 'score': 10, 'quality_tier': 'Excellent', 'resource_type': 'course', 'factors': ['Reputable source (+2)', 'Comprehensive course format (+1.5)', 'Very recent (2023) (+1)', 'Quality indicators (2) (+0.5)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Learn React', 'source': 'Scrimba', 'type': 'course'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Learn React', 'source': 'Scrimba', 'score': 9.0, 'quality_tier': 'Excellent', 'resource_type': 'course', 'factors': ['Comprehensive course format (+1.5)', 'Very recent (2024) (+1)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'JavaScript Guide', 'source': 'MDN Web Docs', 'type': 'documentation'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'JavaScript Guide', 'source': 'MDN Web Docs', 'score': 9.5, 'quality_tier': 'Excellent', 'resource_type': 'documentation', 'factors': ['Reputable source (+2)', 'Very recent (2024) (+1)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'React 18 for Beginners (Full Tutorial)', 'source': 'The Net Ninja (YouTube)', 'type': 'tutorial'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'React 18 for Beginners (Full Tutorial)', 'source': 'The Net Ninja (YouTube)', 'score': 9.0, 'quality_tier': 'Excellent', 'resource_type': 'tutorial', 'factors': ['Practical tutorial format (+1)', 'Very recent (2023) (+1)', 'Quality indicators (1) (+0.5)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'The Road to React', 'source': 'Robin Wieruch', 'type': 'book'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'The Road to React', 'source': 'Robin Wieruch', 'score': 8.5, 'quality_tier': 'Excellent', 'resource_type': 'book', 'factors': ['Very recent (2024) (+1)', 'High-quality indicators (3) (+1)', 'Includes practice exercises (+1)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Introduction to Front-End Development', 'source': 'Coursera (Meta)', 'type': 'course'}
+[2025-11-23 01:30:31] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Introduction to Front-End Development', 'source': 'Coursera (Meta)', 'score': 10, 'quality_tier': 'Excellent', 'resource_type': 'course', 'factors': ['Reputable source (+2)', 'Comprehensive course format (+1.5)', 'Very recent (2023) (+1)', 'Includes practice exercises (+1)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 01:30:31] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Found 7 resources for React Fundamentals & Modern JavaScript
+[2025-11-23 01:30:31] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: resources_found
+[2025-11-23 01:31:01] INFO [learnpath_ai.log_agent_action:59] [ScheduleBuilder] Building schedule | Details: {'hours_per_week': 10}
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Schedule created: 5 sessions/week
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: schedule_created
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_agent_action:59] [ProgressTracker] Initializing tracking | Details: {'skill': 'React'}
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Progress tracking initialized for React
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: tracking_initialized
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_agent_action:59] [LearningPathStorage] Path saved: path_session_20251123_012812
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_agent_action:59] [UserProfile] New goal added: React
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session completed: session_20251123_012812
+[2025-11-23 01:31:16] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Personalized learning path created
+[2025-11-23 01:33:15] INFO [learnpath_ai.log_agent_action:59] [ProgressStore] Module progress created: module_1
+[2025-11-23 01:33:15] INFO [learnpath_ai.log_agent_action:59] [ProgressStore] Session logged: 2.5h
+[2025-11-23 01:33:15] INFO [learnpath_ai.log_agent_action:59] [ProgressStore] Session logged: 1.5h
+[2025-11-23 01:33:15] INFO [learnpath_ai.log_agent_action:59] [ProgressStore] Topic 'Variables' status: completed
+[2025-11-23 23:47:30] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Memory-enhanced orchestrator initialized for gowri
+[2025-11-23 23:47:30] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session created: session_20251123_234730
+[2025-11-23 23:47:36] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: goal_analyzed
+[2025-11-23 23:48:06] INFO [learnpath_ai.log_agent_action:59] [CurriculumDesigner] Designing curriculum | Details: {'skill': 'Data Structures and Algorithms'}
+[2025-11-23 23:48:06] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'Data Structures and Algorithms', 'current_level': 'beginner'}
+[2025-11-23 23:48:06] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'Data Structures and Algorithms', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'beginner', 'reasoning': 'Starting from beginner level'}
+[2025-11-23 23:48:06] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] difficulty_estimator called with inputs: {'skill': 'Data Structures and Algorithms', 'current_level': 'beginner'}
+[2025-11-23 23:48:06] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] difficulty_estimator returned: {'skill': 'Data Structures and Algorithms', 'difficulty': 'MEDIUM', 'score': 2, 'description': 'Requires consistent practice and moderate time investment', 'typical_hours': '50-150 hours', 'current_level': 'beginner', 'reasoning': 'Starting from beginner level'}
+[2025-11-23 23:48:06] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] time_calculator called with inputs: {'skill': 'Data Structures and Algorithms', 'current_level': 'beginner', 'hours_per_week': 10}
+[2025-11-23 23:48:06] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] time_calculator returned: {'skill': 'Data Structures and Algorithms', 'difficulty_score': 2, 'current_level': 'beginner', 'hours_per_week': 10, 'total_hours_needed': 100.0, 'estimated_weeks': 10.0, 'estimated_months': 2.3, 'estimated_days': 70.0, 'pace': 'Aggressive (part-time)', 'milestones': {'25%': {'hours': 25.0, 'weeks': 2.5}, '50%': {'hours': 50.0, 'weeks': 5.0}, '75%': {'hours': 75.0, 'weeks': 7.5}, '100%': {'hours': 100.0, 'weeks': 10.0}}, 'completion_breakdown': {'daily_hours': 1.4, 'weekly_hours': 10, 'monthly_hours': 43.3}}
+[2025-11-23 23:48:42] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Curriculum designed: 7 modules
+[2025-11-23 23:48:42] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: curriculum_designed
+[2025-11-23 23:49:12] INFO [learnpath_ai.log_agent_action:59] [ResourceFinder] Finding resources | Details: {'module': "Foundations: Complexity and 'Big O' Notation"}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Big O Notation – A Simple Explanation with Examples', 'source': 'FreeCodeCamp', 'type': 'video'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Big O Notation – A Simple Explanation with Examples', 'source': 'FreeCodeCamp', 'score': 9.5, 'quality_tier': 'Excellent', 'resource_type': 'video', 'factors': ['Reputable source (+2)', 'Good content type (+0.5)', 'Very recent (2023) (+1)', 'Quality indicators (1) (+0.5)', 'Free access (+0.5)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Algorithmic Toolbox', 'source': 'Coursera', 'type': 'course'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Algorithmic Toolbox', 'source': 'Coursera', 'score': 10, 'quality_tier': 'Excellent', 'resource_type': 'course', 'factors': ['Reputable source (+2)', 'Comprehensive course format (+1.5)', 'Very recent (2024) (+1)', 'Includes practice exercises (+1)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Big O for Coding Interviews and Beyond', 'source': 'Educative', 'type': 'course'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Big O for Coding Interviews and Beyond', 'source': 'Educative', 'score': 8.5, 'quality_tier': 'Excellent', 'resource_type': 'course', 'factors': ['Comprehensive course format (+1.5)', 'Very recent (2024) (+1)', 'Includes practice exercises (+1)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Big O Notation - Data Structures & Algorithms', 'source': 'YouTube', 'type': 'video'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Big O Notation - Data Structures & Algorithms', 'source': 'YouTube', 'score': 7.0, 'quality_tier': 'Good', 'resource_type': 'video', 'factors': ['Very recent (2023) (+1)', 'Quality indicators (1) (+0.5)', 'Free access (+0.5)'], 'recommendation': 'Worth considering'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Big-O Cheat Sheet', 'source': 'bigocheatsheet.com', 'type': 'article'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Big-O Cheat Sheet', 'source': 'bigocheatsheet.com', 'score': 6.5, 'quality_tier': 'Good', 'resource_type': 'article', 'factors': ['Very recent (2024) (+1)', 'Free access (+0.5)'], 'recommendation': 'Worth considering'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'JavaScript Algorithms and Data Structures Masterclass', 'source': 'Udemy', 'type': 'course'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'JavaScript Algorithms and Data Structures Masterclass', 'source': 'Udemy', 'score': 10, 'quality_tier': 'Excellent', 'resource_type': 'course', 'factors': ['Reputable source (+2)', 'Comprehensive course format (+1.5)', 'Very recent (2024) (+1)', 'Quality indicators (1) (+0.5)', 'Includes practice exercises (+1)'], 'recommendation': 'Highly recommended!'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:71] [TOOL] resource_scorer called with inputs: {'title': 'Grokking Algorithms: An Illustrated Guide', 'source': 'Manning Publications', 'type': 'book'}
+[2025-11-23 23:49:35] DEBUG [learnpath_ai.log_tool_usage:73] [TOOL] resource_scorer returned: {'title': 'Grokking Algorithms: An Illustrated Guide', 'source': 'Manning Publications', 'score': 5.5, 'quality_tier': 'Average', 'resource_type': 'book', 'factors': ['Outdated (2016) (-1)', 'Quality indicators (2) (+0.5)', 'Includes practice exercises (+1)'], 'recommendation': 'Consider alternatives if available'}
+[2025-11-23 23:49:35] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Found 7 resources for Foundations: Complexity and 'Big O' Notation
+[2025-11-23 23:49:35] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: resources_found
+[2025-11-23 23:50:05] INFO [learnpath_ai.log_agent_action:59] [ScheduleBuilder] Building schedule | Details: {'hours_per_week': 10}
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Schedule created: 5 sessions/week
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: schedule_created
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_agent_action:59] [ProgressTracker] Initializing tracking | Details: {'skill': 'Data Structures and Algorithms'}
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Progress tracking initialized for Data Structures and Algorithms
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_agent_action:59] [SessionManager] Stage updated to: tracking_initialized
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_agent_action:59] [LearningPathStorage] Path saved: path_session_20251123_234730
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_agent_action:59] [UserProfile] New goal added: Data Structures and Algorithms
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Session completed: session_20251123_234730
+[2025-11-23 23:50:26] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Personalized learning path created

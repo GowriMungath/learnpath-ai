@@ -1,0 +1,58 @@
+{
+  "user_id": "gowri",
+  "created_at": "2025-11-23T23:46:29.317368",
+  "updated_at": "2025-11-23T23:50:26.721281",
+  "personal_info": {
+    "display_name": "gowri",
+    "timezone": null,
+    "language": "en"
+  },
+  "learning_preferences": {
+    "learning_style": null,
+    "preferred_time_commitment": 10,
+    "preferred_session_length": 2,
+    "preferred_study_times": [],
+    "preferred_days": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "difficulty_preference": "progressive",
+    "pace_preference": "steady"
+  },
+  "content_preferences": {
+    "favorite_platforms": [],
+    "preferred_content_types": [],
+    "language_preference": "en",
+    "avoid_platforms": []
+  },
+  "goals": {
+    "current_goals": [
+      {
+        "skill": "Data Structures and Algorithms",
+        "started_at": "2025-11-23T23:50:26.721273",
+        "target_date": null,
+        "status": "active"
+      }
+    ],
+    "completed_goals": [],
+    "long_term_goals": []
+  },
+  "skills": {
+    "learning": [
+      "Data Structures and Algorithms"
+    ],
+    "completed": [],
+    "interested": []
+  },
+  "statistics": {
+    "total_hours_logged": 0,
+    "total_modules_completed": 0,
+    "total_skills_completed": 0,
+    "average_completion_rate": 0,
+    "longest_streak_days": 0,
+    "current_streak_days": 0
+  },
+  "achievements": [],
+  "notes": []
+}

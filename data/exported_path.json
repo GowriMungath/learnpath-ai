@@ -1,0 +1,25 @@
+{
+  "path_id": "test_path_001",
+  "user_id": "test_user",
+  "created_at": "2025-11-23T01:27:50.862048",
+  "updated_at": "2025-11-23T01:27:50.862050",
+  "status": "completed",
+  "skill": "Python Programming",
+  "level": "beginner",
+  "goal": {
+    "skill": "Python Programming",
+    "level": "beginner",
+    "time_commitment": 10
+  },
+  "curriculum": {
+    "skill": "Python Programming",
+    "total_modules": 4,
+    "estimated_total_hours": 100,
+    "modules": []
+  },
+  "resources": null,
+  "schedule": null,
+  "metadata": {},
+  "version": 1,
+  "completed_at": "2025-11-23T01:27:50.862335"
+}

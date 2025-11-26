@@ -1,0 +1,580 @@
+{
+  "learning_20251122_000909": {
+    "id": "learning_20251122_000909",
+    "skill": "Python Programming",
+    "start_date": "2025-11-22",
+    "goal_data": {
+      "skill": "Python Programming",
+      "level": "beginner",
+      "time_commitment": 10
+    },
+    "curriculum": {
+      "total_modules": 2,
+      "estimated_hours": 50
+    },
+    "modules": {
+      "module_1": {
+        "module_number": 1,
+        "title": "Python Basics",
+        "status": "in_progress",
+        "start_date": "2025-11-22",
+        "completion_date": null,
+        "hours_spent": 5.5,
+        "topics": {
+          "variables": {
+            "name": "Variables",
+            "status": "completed",
+            "completion_date": "2025-11-22",
+            "notes": [
+              {
+                "date": "2025-11-22",
+                "note": "Learned about data types"
+              }
+            ]
+          },
+          "control_flow": {
+            "name": "Control Flow",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": [
+              {
+                "date": "2025-11-22",
+                "note": "Practiced if/else statements"
+              }
+            ]
+          }
+        }
+      },
+      "module_2": {
+        "module_number": 2,
+        "title": "Functions",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "function_basics": {
+            "name": "Function Basics",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      }
+    },
+    "statistics": {
+      "total_hours_logged": 5.5,
+      "modules_completed": 0,
+      "topics_completed": 1,
+      "last_activity": "2025-11-22 00:09"
+    }
+  },
+  "learning_20251122_001950": {
+    "id": "learning_20251122_001950",
+    "skill": "React",
+    "start_date": "2025-11-22",
+    "goal_data": {
+      "skill": "React",
+      "level": "beginner",
+      "time_commitment": 10
+    },
+    "curriculum": {
+      "total_modules": 7,
+      "estimated_hours": 100
+    },
+    "modules": {
+      "module_1": {
+        "module_number": 1,
+        "title": "JavaScript Foundations & React Setup",
+        "status": "in_progress",
+        "start_date": "2025-11-22",
+        "completion_date": null,
+        "hours_spent": 2.5,
+        "topics": {
+          "modern_javascript_(es6+)": {
+            "name": "Modern JavaScript (ES6+)",
+            "status": "completed",
+            "completion_date": "2025-11-22",
+            "notes": []
+          },
+          "the_'why'_of_react": {
+            "name": "The 'Why' of React",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "development_environment_setup": {
+            "name": "Development Environment Setup",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "your_first_react_component": {
+            "name": "Your First React Component",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_2": {
+        "module_number": 2,
+        "title": "Core React Concepts: JSX and Components",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_to_jsx": {
+            "name": "Introduction to JSX",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "functional_components": {
+            "name": "Functional Components",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "props_(properties)": {
+            "name": "Props (Properties)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "component_composition": {
+            "name": "Component Composition",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_3": {
+        "module_number": 3,
+        "title": "State and Interactivity",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "the_`usestate`_hook": {
+            "name": "The `useState` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "handling_events": {
+            "name": "Handling Events",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "conditional_rendering": {
+            "name": "Conditional Rendering",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "working_with_lists_and_keys": {
+            "name": "Working with Lists and Keys",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_4": {
+        "module_number": 4,
+        "title": "Component Lifecycle and Data Fetching",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "the_`useeffect`_hook": {
+            "name": "The `useEffect` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "fetching_data_from_an_api": {
+            "name": "Fetching Data from an API",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "managing_loading_and_error_states": {
+            "name": "Managing Loading and Error States",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_dependency_array": {
+            "name": "The Dependency Array",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_5": {
+        "module_number": 5,
+        "title": "Building Multi-Page Applications with React Router",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_to_client-side_routing": {
+            "name": "Introduction to Client-Side Routing",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "setting_up_react_router": {
+            "name": "Setting up React Router",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "creating_routes_and_links": {
+            "name": "Creating Routes and Links",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "dynamic_routes_&_url_parameters": {
+            "name": "Dynamic Routes & URL Parameters",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_6": {
+        "module_number": 6,
+        "title": "Advanced Hooks and Forms",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "controlled_components_and_forms": {
+            "name": "Controlled Components and Forms",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_`usecontext`_hook": {
+            "name": "The `useContext` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_`useref`_hook": {
+            "name": "The `useRef` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "creating_custom_hooks": {
+            "name": "Creating Custom Hooks",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_7": {
+        "module_number": 7,
+        "title": "Final Capstone Project",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "project_planning_&_scoping": {
+            "name": "Project Planning & Scoping",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "component_implementation": {
+            "name": "Component Implementation",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "state_management_&_api_integration": {
+            "name": "State Management & API Integration",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "final_touches_and_deployment": {
+            "name": "Final Touches and Deployment",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      }
+    },
+    "statistics": {
+      "total_hours_logged": 2.5,
+      "modules_completed": 0,
+      "topics_completed": 1,
+      "last_activity": "2025-11-22 00:19"
+    }
+  },
+  "learning_20251124_004146": {
+    "id": "learning_20251124_004146",
+    "skill": "React",
+    "start_date": "2025-11-24",
+    "goal_data": {
+      "skill": "React",
+      "level": "beginner",
+      "time_commitment": 10
+    },
+    "curriculum": {
+      "total_modules": 7,
+      "estimated_hours": 100
+    },
+    "modules": {
+      "module_1": {
+        "module_number": 1,
+        "title": "JavaScript Fundamentals for React",
+        "status": "in_progress",
+        "start_date": "2025-11-24",
+        "completion_date": null,
+        "hours_spent": 2.5,
+        "topics": {
+          "modern_javascript_(es6+)": {
+            "name": "Modern JavaScript (ES6+)",
+            "status": "completed",
+            "completion_date": "2025-11-24",
+            "notes": []
+          },
+          "array_methods": {
+            "name": "Array Methods",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "asynchronous_javascript": {
+            "name": "Asynchronous JavaScript",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "modules_and_imports/exports": {
+            "name": "Modules and Imports/Exports",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_2": {
+        "module_number": 2,
+        "title": "React Fundamentals & Core Concepts",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_to_react_and_setup": {
+            "name": "Introduction to React and Setup",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "jsx_(javascript_xml)": {
+            "name": "JSX (JavaScript XML)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "functional_components": {
+            "name": "Functional Components",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "props_(properties)": {
+            "name": "Props (Properties)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_3": {
+        "module_number": 3,
+        "title": "State, Lifecycle, and Hooks",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "handling_events": {
+            "name": "Handling Events",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_`usestate`_hook": {
+            "name": "The `useState` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_`useeffect`_hook": {
+            "name": "The `useEffect` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "conditional_rendering": {
+            "name": "Conditional Rendering",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_4": {
+        "module_number": 4,
+        "title": "Data Fetching & Working with APIs",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "fetching_data_with_`useeffect`": {
+            "name": "Fetching Data with `useEffect`",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "handling_loading_and_error_states": {
+            "name": "Handling Loading and Error States",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "working_with_forms": {
+            "name": "Working with Forms",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_5": {
+        "module_number": 5,
+        "title": "Routing with React Router",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_to_client-side_routing": {
+            "name": "Introduction to Client-Side Routing",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "navigation_and_links": {
+            "name": "Navigation and Links",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "url_parameters": {
+            "name": "URL Parameters",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "programmatic_navigation": {
+            "name": "Programmatic Navigation",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_6": {
+        "module_number": 6,
+        "title": "Global State Management & Advanced Hooks",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "prop_drilling_problem": {
+            "name": "Prop Drilling Problem",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "context_api": {
+            "name": "Context API",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_`usereducer`_hook": {
+            "name": "The `useReducer` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "performance_hooks:_`usememo`_and_`usecallback`": {
+            "name": "Performance Hooks: `useMemo` and `useCallback`",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_7": {
+        "module_number": 7,
+        "title": "Styling, Testing, and Deployment",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "advanced_styling_options": {
+            "name": "Advanced Styling Options",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "introduction_to_testing": {
+            "name": "Introduction to Testing",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "building_and_deployment": {
+            "name": "Building and Deployment",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      }
+    },
+    "statistics": {
+      "total_hours_logged": 2.5,
+      "modules_completed": 0,
+      "topics_completed": 1,
+      "last_activity": "2025-11-24 00:41"
+    }
+  }
+}

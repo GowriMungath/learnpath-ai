@@ -1,0 +1,1044 @@
+{
+  "learning_20251123_012323": {
+    "id": "learning_20251123_012323",
+    "skill": "Python Programming",
+    "start_date": "2025-11-23",
+    "goal_data": {
+      "skill": "Python Programming",
+      "level": "beginner",
+      "motivation": null,
+      "specific_interests": [],
+      "needs_clarification": true,
+      "time_commitment": 10,
+      "learning_style": "mixed",
+      "deadline": "flexible",
+      "target_outcome": "general proficiency"
+    },
+    "curriculum": {
+      "total_modules": 7,
+      "estimated_hours": 100.0
+    },
+    "modules": {
+      "module_1": {
+        "module_number": 1,
+        "title": "Python Fundamentals",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_and_environment_setup": {
+            "name": "Introduction and Environment Setup",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "basic_syntax,_variables,_and_comments": {
+            "name": "Basic Syntax, Variables, and Comments",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "core_data_types": {
+            "name": "Core Data Types",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "operators_and_basic_input/output": {
+            "name": "Operators and Basic Input/Output",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_2": {
+        "module_number": 2,
+        "title": "Control Flow and Functions",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "conditional_statements": {
+            "name": "Conditional Statements",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "loops": {
+            "name": "Loops",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "functions": {
+            "name": "Functions",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "variable_scope": {
+            "name": "Variable Scope",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_3": {
+        "module_number": 3,
+        "title": "Core Data Structures",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "lists": {
+            "name": "Lists",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "tuples_and_sets": {
+            "name": "Tuples and Sets",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "dictionaries": {
+            "name": "Dictionaries",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "working_with_nested_data_structures": {
+            "name": "Working with Nested Data Structures",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_4": {
+        "module_number": 4,
+        "title": "Introduction to Object-Oriented Programming (OOP)",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "classes_and_objects": {
+            "name": "Classes and Objects",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "methods_and_the_'__init__'_constructor": {
+            "name": "Methods and the '__init__' Constructor",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "inheritance": {
+            "name": "Inheritance",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "encapsulation": {
+            "name": "Encapsulation",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_5": {
+        "module_number": 5,
+        "title": "File Handling and the Standard Library",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "reading_and_writing_text_files": {
+            "name": "Reading and Writing Text Files",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "working_with_json": {
+            "name": "Working with JSON",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "exploring_standard_library_modules": {
+            "name": "Exploring Standard Library Modules",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_6": {
+        "module_number": 6,
+        "title": "Intermediate Python and Package Management",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "error_and_exception_handling": {
+            "name": "Error and Exception Handling",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "comprehensions_and_lambda_functions": {
+            "name": "Comprehensions and Lambda Functions",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "package_management_with_pip": {
+            "name": "Package Management with Pip",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "using_a_third-party_library_(requests)": {
+            "name": "Using a Third-Party Library (Requests)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_7": {
+        "module_number": 7,
+        "title": "Capstone Project and Next Steps",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "virtual_environments": {
+            "name": "Virtual Environments",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "project_planning_and_structuring": {
+            "name": "Project Planning and Structuring",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "capstone_project_development": {
+            "name": "Capstone Project Development",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "exploring_the_python_ecosystem": {
+            "name": "Exploring the Python Ecosystem",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      }
+    },
+    "statistics": {
+      "total_hours_logged": 0,
+      "modules_completed": 0,
+      "topics_completed": 0,
+      "last_activity": null
+    }
+  },
+  "learning_20251123_013116": {
+    "id": "learning_20251123_013116",
+    "skill": "React",
+    "start_date": "2025-11-23",
+    "goal_data": {
+      "skill": "React",
+      "level": "Not specified",
+      "motivation": "To use it for web development",
+      "specific_interests": [],
+      "needs_clarification": true,
+      "time_commitment": 10,
+      "learning_style": null,
+      "preferred_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "session_length": 2
+    },
+    "curriculum": {
+      "total_modules": 8,
+      "estimated_hours": 100
+    },
+    "modules": {
+      "module_1": {
+        "module_number": 1,
+        "title": "React Fundamentals & Modern JavaScript",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_to_react_&_development_environment_setup": {
+            "name": "Introduction to React & Development Environment Setup",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "essential_javascript_(es6+)": {
+            "name": "Essential JavaScript (ES6+)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "jsx_(javascript_xml)": {
+            "name": "JSX (JavaScript XML)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "functional_components_&_props": {
+            "name": "Functional Components & Props",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_2": {
+        "module_number": 2,
+        "title": "State, Events, and Conditional Rendering",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "the_`usestate`_hook": {
+            "name": "The `useState` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "handling_user_events": {
+            "name": "Handling User Events",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "conditional_rendering": {
+            "name": "Conditional Rendering",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "working_with_lists_&_keys": {
+            "name": "Working with Lists & Keys",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_3": {
+        "module_number": 3,
+        "title": "Styling in React",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "css_modules": {
+            "name": "CSS Modules",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "css-in-js_(styled-components_/_emotion)": {
+            "name": "CSS-in-JS (Styled-Components / Emotion)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "using_ui_component_libraries": {
+            "name": "Using UI Component Libraries",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_4": {
+        "module_number": 4,
+        "title": "The Effect Hook and Custom Hooks",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "the_`useeffect`_hook_for_side_effects": {
+            "name": "The `useEffect` Hook for Side Effects",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "fetching_data_with_`useeffect`": {
+            "name": "Fetching Data with `useEffect`",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "creating_custom_hooks": {
+            "name": "Creating Custom Hooks",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_5": {
+        "module_number": 5,
+        "title": "Building Multi-Page Applications with React Router",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_to_client-side_routing": {
+            "name": "Introduction to Client-Side Routing",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "setting_up_react_router": {
+            "name": "Setting up React Router",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "navigation_with_`link`_and_`usenavigate`": {
+            "name": "Navigation with `Link` and `useNavigate`",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "dynamic_routes_&_url_parameters": {
+            "name": "Dynamic Routes & URL Parameters",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_6": {
+        "module_number": 6,
+        "title": "Advanced State Management",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "prop_drilling_&_its_problems": {
+            "name": "Prop Drilling & Its Problems",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_context_api": {
+            "name": "The Context API",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_`usereducer`_hook": {
+            "name": "The `useReducer` Hook",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "introduction_to_global_state_libraries": {
+            "name": "Introduction to Global State Libraries",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_7": {
+        "module_number": 7,
+        "title": "Forms and Data Handling",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "controlled_components_&_form_state": {
+            "name": "Controlled Components & Form State",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "handling_form_submission": {
+            "name": "Handling Form Submission",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "client-side_form_validation": {
+            "name": "Client-Side Form Validation",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "introduction_to_form_libraries": {
+            "name": "Introduction to Form Libraries",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_8": {
+        "module_number": 8,
+        "title": "Performance, Testing, and Deployment",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "performance_optimization_with_`react.memo`_and_`usecallback`": {
+            "name": "Performance Optimization with `React.memo` and `useCallback`",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "introduction_to_testing_with_react_testing_library": {
+            "name": "Introduction to Testing with React Testing Library",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "building_for_production": {
+            "name": "Building for Production",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "deployment_to_netlify/vercel": {
+            "name": "Deployment to Netlify/Vercel",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      }
+    },
+    "statistics": {
+      "total_hours_logged": 0,
+      "modules_completed": 0,
+      "topics_completed": 0,
+      "last_activity": null
+    }
+  },
+  "learning_20251123_235026": {
+    "id": "learning_20251123_235026",
+    "skill": "Data Structures and Algorithms",
+    "start_date": "2025-11-23",
+    "goal_data": {
+      "skill": "Data Structures and Algorithms",
+      "level": "beginner",
+      "motivation": null,
+      "specific_interests": [],
+      "needs_clarification": true,
+      "time_commitment": 10,
+      "learning_style": null,
+      "preferred_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "session_length": 2
+    },
+    "curriculum": {
+      "total_modules": 7,
+      "estimated_hours": 100
+    },
+    "modules": {
+      "module_1": {
+        "module_number": 1,
+        "title": "Foundations: Complexity and 'Big O' Notation",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_to_algorithms": {
+            "name": "Introduction to Algorithms",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "asymptotic_analysis_&_big_o_notation": {
+            "name": "Asymptotic Analysis & Big O Notation",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "analyzing_common_complexities": {
+            "name": "Analyzing Common Complexities",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_2": {
+        "module_number": 2,
+        "title": "Core Linear Data Structures",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "arrays_and_strings": {
+            "name": "Arrays and Strings",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "linked_lists_(singly_&_doubly)": {
+            "name": "Linked Lists (Singly & Doubly)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "stacks_(lifo)": {
+            "name": "Stacks (LIFO)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "queues_(fifo)": {
+            "name": "Queues (FIFO)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_3": {
+        "module_number": 3,
+        "title": "Essential Algorithms: Searching & Sorting",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "searching_algorithms": {
+            "name": "Searching Algorithms",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "basic_sorting_algorithms_(o(n^2))": {
+            "name": "Basic Sorting Algorithms (O(n^2))",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "efficient_sorting_algorithms_(o(n_log_n))": {
+            "name": "Efficient Sorting Algorithms (O(n log n))",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_4": {
+        "module_number": 4,
+        "title": "Non-Linear Data Structures: Trees",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "introduction_to_trees": {
+            "name": "Introduction to Trees",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "binary_search_trees_(bst)": {
+            "name": "Binary Search Trees (BST)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "tree_traversal_algorithms": {
+            "name": "Tree Traversal Algorithms",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_5": {
+        "module_number": 5,
+        "title": "Hash Tables and Graphs",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "hash_tables": {
+            "name": "Hash Tables",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "introduction_to_graphs": {
+            "name": "Introduction to Graphs",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "graph_traversal": {
+            "name": "Graph Traversal",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_6": {
+        "module_number": 6,
+        "title": "Advanced Algorithm Paradigms",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "recursion": {
+            "name": "Recursion",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "heaps_and_priority_queues": {
+            "name": "Heaps and Priority Queues",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "greedy_algorithms": {
+            "name": "Greedy Algorithms",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "introduction_to_dynamic_programming": {
+            "name": "Introduction to Dynamic Programming",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_7": {
+        "module_number": 7,
+        "title": "Capstone: Practical Problem Solving",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "problem-solving_strategies": {
+            "name": "Problem-Solving Strategies",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "solving_leetcode-style_problems": {
+            "name": "Solving LeetCode-Style Problems",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      }
+    },
+    "statistics": {
+      "total_hours_logged": 0,
+      "modules_completed": 0,
+      "topics_completed": 0,
+      "last_activity": null
+    }
+  },
+  "learning_20251124_230319": {
+    "id": "learning_20251124_230319",
+    "skill": "Software Development Life Cycle (SDLC)",
+    "start_date": "2025-11-24",
+    "goal_data": {
+      "skill": "Software Development Life Cycle (SDLC)",
+      "level": "beginner",
+      "motivation": null,
+      "specific_interests": [],
+      "needs_clarification": true,
+      "time_commitment": 10,
+      "learning_style": null,
+      "preferred_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "session_length": 2
+    },
+    "curriculum": {
+      "total_modules": 8,
+      "estimated_hours": 100
+    },
+    "modules": {
+      "module_1": {
+        "module_number": 1,
+        "title": "Foundations of the SDLC",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "what_is_the_sdlc?": {
+            "name": "What is the SDLC?",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_core_phases_of_sdlc": {
+            "name": "The Core Phases of SDLC",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "overview_of_major_sdlc_models": {
+            "name": "Overview of Major SDLC Models",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_2": {
+        "module_number": 2,
+        "title": "Phase 1: Requirement Analysis and Planning",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "requirement_gathering_techniques": {
+            "name": "Requirement Gathering Techniques",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "creating_a_software_requirement_specification_(srs)": {
+            "name": "Creating a Software Requirement Specification (SRS)",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "project_planning_and_feasibility": {
+            "name": "Project Planning and Feasibility",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_3": {
+        "module_number": 3,
+        "title": "Phase 2: System and Software Design",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "high-level_vs._low-level_design": {
+            "name": "High-Level vs. Low-Level Design",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "ui/ux_design_fundamentals": {
+            "name": "UI/UX Design Fundamentals",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "database_design": {
+            "name": "Database Design",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_4": {
+        "module_number": 4,
+        "title": "Phase 3: Development and Implementation",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "coding_standards_and_best_practices": {
+            "name": "Coding Standards and Best Practices",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "version_control_with_git": {
+            "name": "Version Control with Git",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "from_design_to_code": {
+            "name": "From Design to Code",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_5": {
+        "module_number": 5,
+        "title": "Phase 4: Testing and Quality Assurance",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "fundamentals_of_software_testing": {
+            "name": "Fundamentals of Software Testing",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "levels_of_testing": {
+            "name": "Levels of Testing",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "bug_tracking_and_reporting": {
+            "name": "Bug Tracking and Reporting",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_6": {
+        "module_number": 6,
+        "title": "Phase 5 & 6: Deployment and Maintenance",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "the_deployment_process": {
+            "name": "The Deployment Process",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "release_strategies": {
+            "name": "Release Strategies",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "software_maintenance": {
+            "name": "Software Maintenance",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_7": {
+        "module_number": 7,
+        "title": "Deep Dive: Agile Methodologies",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "agile_manifesto_and_principles": {
+            "name": "Agile Manifesto and Principles",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_scrum_framework": {
+            "name": "The Scrum Framework",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "the_kanban_method": {
+            "name": "The Kanban Method",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      },
+      "module_8": {
+        "module_number": 8,
+        "title": "Capstone Project and Modern Practices",
+        "status": "not_started",
+        "start_date": null,
+        "completion_date": null,
+        "hours_spent": 0,
+        "topics": {
+          "capstone_project:_the_full_cycle": {
+            "name": "Capstone Project: The Full Cycle",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "introduction_to_devops": {
+            "name": "Introduction to DevOps",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          },
+          "introduction_to_ci/cd": {
+            "name": "Introduction to CI/CD",
+            "status": "not_started",
+            "completion_date": null,
+            "notes": []
+          }
+        }
+      }
+    },
+    "statistics": {
+      "total_hours_logged": 0,
+      "modules_completed": 0,
+      "topics_completed": 0,
+      "last_activity": null
+    }
+  }
+}

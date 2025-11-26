@@ -1,0 +1,22 @@
+# LearnPath AI - Project Dependencies
+
+# Core AI Framework
+google-genai>=0.8.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Note: Standard library modules used (no additional dependencies):
+# - json (built-in)
+# - os (built-in)
+# - time (built-in)
+# - datetime (built-in)
+# - logging (built-in)
+# - typing (built-in)
+# - collections (built-in)
+# - contextlib (built-in)
+
+# Development Dependencies (optional)
+# pytest>=7.4.0  # For testing
+# black>=23.0.0  # For code formatting
+# flake8>=6.0.0  # For linting

@@ -1,0 +1,262 @@
+[
+  {
+    "trace_id": "trace_20251124_003853_827960",
+    "trace_name": "analyze_goal",
+    "start_time": "2025-11-24T00:38:53.827971",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "analyze_goal",
+        "span_type": "agent",
+        "start_time": "2025-11-24T00:38:53.828119",
+        "start_timestamp": 1763962733.8281212,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T00:38:59.905659",
+    "status": "success",
+    "total_duration_seconds": 6.077688
+  },
+  {
+    "trace_id": "trace_20251124_003929_963467",
+    "trace_name": "design_curriculum",
+    "start_time": "2025-11-24T00:39:29.963502",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "design_curriculum",
+        "span_type": "agent",
+        "start_time": "2025-11-24T00:39:29.964110",
+        "start_timestamp": 1763962769.964114,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T00:40:05.654228",
+    "status": "success",
+    "total_duration_seconds": 35.690726
+  },
+  {
+    "trace_id": "trace_20251124_004035_708202",
+    "trace_name": "find_resources",
+    "start_time": "2025-11-24T00:40:35.708226",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "find_resources",
+        "span_type": "agent",
+        "start_time": "2025-11-24T00:40:35.708522",
+        "start_timestamp": 1763962835.708525,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T00:40:57.817672",
+    "status": "success",
+    "total_duration_seconds": 22.109446
+  },
+  {
+    "trace_id": "trace_20251124_004127_869656",
+    "trace_name": "build_schedule",
+    "start_time": "2025-11-24T00:41:27.869677",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "build_schedule",
+        "span_type": "agent",
+        "start_time": "2025-11-24T00:41:27.870156",
+        "start_timestamp": 1763962887.8701599,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T00:41:46.876326",
+    "status": "success",
+    "total_duration_seconds": 19.006649
+  },
+  {
+    "trace_id": "trace_20251124_004146_880454",
+    "trace_name": "initialize_tracking",
+    "start_time": "2025-11-24T00:41:46.880497",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "initialize_tracking",
+        "span_type": "agent",
+        "start_time": "2025-11-24T00:41:46.881508",
+        "start_timestamp": 1763962906.881516,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T00:41:46.884215",
+    "status": "success",
+    "total_duration_seconds": 0.003718
+  },
+  {
+    "trace_id": "trace_20251124_004146_884630",
+    "trace_name": "log_activity",
+    "start_time": "2025-11-24T00:41:46.884642",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "log_activity",
+        "span_type": "agent",
+        "start_time": "2025-11-24T00:41:46.884995",
+        "start_timestamp": 1763962906.8849971,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T00:41:46.886527",
+    "status": "success",
+    "total_duration_seconds": 0.001885
+  },
+  {
+    "trace_id": "trace_20251124_004146_887186",
+    "trace_name": "mark_topic_complete",
+    "start_time": "2025-11-24T00:41:46.887199",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "mark_topic_complete",
+        "span_type": "agent",
+        "start_time": "2025-11-24T00:41:46.887774",
+        "start_timestamp": 1763962906.887778,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T00:41:46.889361",
+    "status": "success",
+    "total_duration_seconds": 0.002162
+  },
+  {
+    "trace_id": "trace_20251124_004146_889744",
+    "trace_name": "get_progress_summary",
+    "start_time": "2025-11-24T00:41:46.889753",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "get_progress_summary",
+        "span_type": "agent",
+        "start_time": "2025-11-24T00:41:46.890192",
+        "start_timestamp": 1763962906.890194,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T00:41:46.890858",
+    "status": "success",
+    "total_duration_seconds": 0.001105
+  },
+  {
+    "trace_id": "trace_20251124_230010_593912",
+    "trace_name": "analyze_goal",
+    "start_time": "2025-11-24T23:00:10.593919",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "analyze_goal",
+        "span_type": "agent",
+        "start_time": "2025-11-24T23:00:10.594802",
+        "start_timestamp": 1764043210.594804,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T23:00:17.363784",
+    "status": "success",
+    "total_duration_seconds": 6.769865
+  },
+  {
+    "trace_id": "trace_20251124_230047_374020",
+    "trace_name": "design_curriculum",
+    "start_time": "2025-11-24T23:00:47.374093",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "design_curriculum",
+        "span_type": "agent",
+        "start_time": "2025-11-24T23:00:47.375829",
+        "start_timestamp": 1764043247.375835,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T23:01:33.663891",
+    "status": "success",
+    "total_duration_seconds": 46.289798
+  },
+  {
+    "trace_id": "trace_20251124_230203_679195",
+    "trace_name": "find_resources",
+    "start_time": "2025-11-24T23:02:03.679301",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "find_resources",
+        "span_type": "agent",
+        "start_time": "2025-11-24T23:02:03.681512",
+        "start_timestamp": 1764043323.681525,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T23:02:32.850431",
+    "status": "success",
+    "total_duration_seconds": 29.17113
+  },
+  {
+    "trace_id": "trace_20251124_230302_862785",
+    "trace_name": "build_schedule",
+    "start_time": "2025-11-24T23:03:02.862882",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "build_schedule",
+        "span_type": "agent",
+        "start_time": "2025-11-24T23:03:02.865971",
+        "start_timestamp": 1764043382.865986,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T23:03:19.114792",
+    "status": "success",
+    "total_duration_seconds": 16.25191
+  },
+  {
+    "trace_id": "trace_20251124_230319_125276",
+    "trace_name": "initialize_tracking",
+    "start_time": "2025-11-24T23:03:19.125322",
+    "metadata": {},
+    "spans": [
+      {
+        "span_id": "span_0",
+        "span_name": "initialize_tracking",
+        "span_type": "agent",
+        "start_time": "2025-11-24T23:03:19.126468",
+        "start_timestamp": 1764043399.1264782,
+        "metadata": {},
+        "status": "in_progress"
+      }
+    ],
+    "end_time": "2025-11-24T23:03:19.132241",
+    "status": "success",
+    "total_duration_seconds": 0.006919
+  }
+]

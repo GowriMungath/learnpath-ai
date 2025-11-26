@@ -1,0 +1,48 @@
+[2025-11-19 20:53:32] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 1: Basic Goal Analysis
+[2025-11-19 20:53:32] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Agent created successfully
+[2025-11-19 20:53:32] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Analyzing user goal
+[2025-11-19 20:53:38] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 1 completed
+[2025-11-19 20:53:38] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 2: Clarifying Questions
+[2025-11-19 20:53:38] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Generating clarifying questions
+[2025-11-19 20:53:50] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 2 completed
+[2025-11-19 20:53:50] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 3: Goal Finalization
+[2025-11-19 20:53:50] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Finalizing complete goal
+[2025-11-19 20:53:50] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 3 completed
+[2025-11-19 20:53:50] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 4: End-to-End Workflow
+[2025-11-19 20:53:54] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 4 completed - All tests passed!
+[2025-11-19 20:57:40] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 1: Basic Goal Analysis
+[2025-11-19 20:57:40] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Agent created successfully
+[2025-11-19 20:57:40] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Analyzing user goal
+[2025-11-19 20:57:48] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 1 completed
+[2025-11-19 20:57:48] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 2: Clarifying Questions
+[2025-11-19 20:57:48] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Generating clarifying questions
+[2025-11-19 20:58:00] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 2 completed
+[2025-11-19 20:58:00] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 3: Goal Finalization
+[2025-11-19 20:58:00] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Finalizing complete goal
+[2025-11-19 20:58:00] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 3 completed
+[2025-11-19 20:58:00] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 4: End-to-End Workflow
+[2025-11-19 20:58:07] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 4 completed - All tests passed!
+[2025-11-19 21:04:46] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 1: Basic Goal Analysis
+[2025-11-19 21:04:46] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Agent created successfully
+[2025-11-19 21:04:46] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Analyzing user goal
+[2025-11-19 21:04:54] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 1 completed
+[2025-11-19 21:04:54] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 2: Clarifying Questions
+[2025-11-19 21:04:54] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Generating clarifying questions
+[2025-11-19 21:05:06] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 2 completed
+[2025-11-19 21:05:06] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 3: Goal Finalization
+[2025-11-19 21:05:06] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Finalizing complete goal
+[2025-11-19 21:05:06] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 3 completed
+[2025-11-19 21:05:06] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 4: End-to-End Workflow
+[2025-11-19 21:05:13] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 4 completed - All tests passed!
+[2025-11-19 23:17:11] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 1: Basic Goal Analysis
+[2025-11-19 23:17:11] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Agent created successfully
+[2025-11-19 23:17:11] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Analyzing user goal
+[2025-11-19 23:17:19] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 1 completed
+[2025-11-19 23:17:49] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 2: Clarifying Questions
+[2025-11-19 23:17:49] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Generating clarifying questions
+[2025-11-19 23:18:01] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 2 completed
+[2025-11-19 23:18:31] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 3: Goal Finalization
+[2025-11-19 23:18:31] INFO [learnpath_ai.log_agent_action:59] [GoalAnalyzer] Finalizing complete goal
+[2025-11-19 23:18:31] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 3 completed
+[2025-11-19 23:19:01] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Starting Test 4: End-to-End Workflow
+[2025-11-19 23:19:46] INFO [learnpath_ai.log_milestone:98] 🎯 MILESTONE: Test 4 completed - All tests passed!

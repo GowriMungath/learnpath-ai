@@ -1,0 +1,26 @@
+{
+  "user_id": "default_user",
+  "created_at": "2025-11-23T01:20:27.276657",
+  "preferences": {
+    "learning_style": "mixed",
+    "preferred_time_commitment": 10,
+    "favorite_platforms": [],
+    "completed_skills": []
+  },
+  "learning_history": [
+    {
+      "timestamp": "2025-11-23T01:23:23.159694",
+      "skill": "Python Programming",
+      "level": "beginner",
+      "total_hours": 100.0,
+      "completed": false
+    }
+  ],
+  "patterns": {
+    "average_hours_per_week": 0,
+    "preferred_session_length": 2,
+    "completion_rate": 0,
+    "favorite_resource_types": []
+  },
+  "notes": []
+}

@@ -1,0 +1,62 @@
+{
+  "test_progress_001": {
+    "created_at": "2025-11-23T01:33:15.738951",
+    "modules": {
+      "module_1": {
+        "module_number": 1,
+        "title": "Python Basics",
+        "status": "in_progress",
+        "progress_percentage": 33.3,
+        "start_date": "2025-11-23T01:33:15.739387",
+        "completion_date": null,
+        "time_spent_hours": 4.0,
+        "topics": {
+          "variables": {
+            "name": "Variables",
+            "status": "completed",
+            "completion_date": "2025-11-23T01:33:15.739613",
+            "time_spent_hours": 0,
+            "notes": []
+          },
+          "control_flow": {
+            "name": "Control Flow",
+            "status": "not_started",
+            "completion_date": null,
+            "time_spent_hours": 0,
+            "notes": []
+          },
+          "functions": {
+            "name": "Functions",
+            "status": "not_started",
+            "completion_date": null,
+            "time_spent_hours": 0,
+            "notes": []
+          }
+        },
+        "notes": [],
+        "last_activity": "2025-11-23T01:33:15.739510"
+      }
+    },
+    "sessions": [
+      {
+        "timestamp": "2025-11-23T01:33:15.739383",
+        "module_number": 1,
+        "duration_hours": 2.5,
+        "topics_covered": [
+          "Variables"
+        ],
+        "notes": "Learned about data types"
+      },
+      {
+        "timestamp": "2025-11-23T01:33:15.739507",
+        "module_number": 1,
+        "duration_hours": 1.5,
+        "topics_covered": [
+          "Control Flow"
+        ],
+        "notes": "Practiced if/else"
+      }
+    ],
+    "achievements": []
+  }
+}

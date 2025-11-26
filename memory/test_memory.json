@@ -1,0 +1,44 @@
+{
+  "user_id": "default_user",
+  "created_at": "2025-11-23T00:44:41.490042",
+  "preferences": {
+    "learning_style": "hands-on projects",
+    "preferred_time_commitment": 10,
+    "favorite_platforms": [],
+    "completed_skills": [
+      "Python"
+    ]
+  },
+  "learning_history": [
+    {
+      "timestamp": "2025-11-23T00:44:41.490393",
+      "skill": "Python",
+      "level": "beginner",
+      "total_hours": 100,
+      "completed": true
+    },
+    {
+      "timestamp": "2025-11-23T00:44:41.490478",
+      "skill": "JavaScript",
+      "level": "beginner",
+      "total_hours": 50,
+      "completed": false
+    }
+  ],
+  "patterns": {
+    "average_hours_per_week": 12,
+    "preferred_session_length": 2,
+    "completion_rate": 0.75,
+    "favorite_resource_types": []
+  },
+  "notes": [
+    {
+      "timestamp": "2025-11-23T00:44:41.491149",
+      "content": "Great progress on Python!",
+      "tags": [
+        "achievement",
+        "python"
+      ]
+    }
+  ]
+}
