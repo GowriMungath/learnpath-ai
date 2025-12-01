@@ -203,25 +203,22 @@ class LearnPathOrchestrator:
             return None
     
     def _find_resources(self, curriculum: dict) -> dict:
-        """Step 3: Find learning resources"""
+        """Step 3: Find learning resources for all modules"""
         print("\n🔍 STEP 3: FINDING LEARNING RESOURCES")
         print("-" * 70)
-        print("⏱️  Finding resources for Module 1...\n")
+        print("⏱️  Finding resources for all modules...\n")
         
         try:
-            # Wait to avoid rate limits
-            time.sleep(30)
+            time.sleep(30)  # Rate limit
+            resources_result = {}
+            learning_style = curriculum.get('goal_data', {}).get('learning_style', 'mixed')
             
             log_agent_action("Orchestrator", "Starting resource finding")
-            
-            # For demo, just find resources for first module
-            first_module = curriculum.get('modules', [])[0] if curriculum.get('modules') else None
-            
-            if first_module:
-                learning_style = curriculum.get('goal_data', {}).get('learning_style', 'mixed')
-                resources = self.resource_finder.find_resources(first_module, learning_style)
+
+            for idx, module in enumerate(curriculum.get('modules', []), start=1):
+                resources = self.resource_finder.find_resources(module, learning_style)
                 
-                print(f"\n✅ Resources Found!")
+                print(f"\n✅ Resources Found for module {idx}: {module.get('title')}")
                 print(f"   Total Resources: {resources.get('total_found')}")
                 print(f"   High Quality (7+): {resources.get('high_quality_count')}")
                 
@@ -230,20 +227,17 @@ class LearnPathOrchestrator:
                 for i, res in enumerate(resources.get('resources', [])[:3], 1):
                     print(f"      {i}. {res.get('title')} ({res.get('quality_score')}/10)")
                 
-                result = {
-                    "module_1": resources,
-                    "note": "Resources found for Module 1 only (demo mode)"
-                }
-                
-                self.session_manager.store_resources(result)
-                return result
-            else:
-                return {"error": "No modules found"}
-                
+                resources_result[f"module_{idx}"] = resources
+            
+            resources_result["note"] = "Resources found for all modules"
+            self.session_manager.store_resources(resources_result)
+            return resources_result
+
         except Exception as e:
             print(f"❌ Resource finding error: {e}")
             log_error("ResourceFinder", e)
             return {"error": str(e), "note": "Resource finding skipped"}
+
     
     def _build_schedule(self, curriculum: dict, goal_data: dict) -> dict:
         """Step 4: Build study schedule"""

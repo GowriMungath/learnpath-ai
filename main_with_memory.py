@@ -248,43 +248,38 @@ class MemoryEnhancedOrchestrator:
             return None
     
     def _find_personalized_resources(self, curriculum: dict) -> dict:
-        """Find resources matching user preferences"""
+        """Find resources matching user preferences for all modules"""
         print("\n🔍 STEP 3: FINDING PERSONALIZED RESOURCES")
         print("-" * 70)
         print("⏱️  Matching your content preferences...\n")
         
         try:
             time.sleep(30)  # Rate limit
-            
-            first_module = curriculum.get('modules', [])[0] if curriculum.get('modules') else None
-            
-            if first_module:
-                learning_style = self.personalization.get('learning_style', 'mixed')
-                resources = self.resource_finder.find_resources(first_module, learning_style)
+            resources_result = {}
+            learning_style = self.personalization.get('learning_style', 'mixed')
+            favorite_platforms = self.personalization.get('content_preferences', {}).get('favorite_platforms', [])
+
+            for idx, module in enumerate(curriculum.get('modules', []), start=1):
+                resources = self.resource_finder.find_resources(module, learning_style)
                 
-                # Filter by favorite platforms if available
-                favorite_platforms = self.personalization.get('content_preferences', {}).get('favorite_platforms', [])
                 if favorite_platforms:
                     print(f"   Prioritizing: {', '.join(favorite_platforms)}")
                 
-                print(f"\n✅ Resources found!")
+                print(f"\n✅ Resources found for module {idx}: {module.get('title')}")
                 print(f"   Total: {resources.get('total_found')}")
                 print(f"   High Quality: {resources.get('high_quality_count')}")
                 
-                result = {
-                    "module_1": resources,
-                    "note": "Personalized based on your preferences"
-                }
-                
-                self.session_manager.store_resources(result)
-                return result
+                resources_result[f"module_{idx}"] = resources
             
-            return {"note": "No modules available"}
+            resources_result["note"] = "Personalized based on your preferences"
+            self.session_manager.store_resources(resources_result)
+            return resources_result
             
         except Exception as e:
             print(f"❌ Error: {e}")
             log_error("ResourceFinder", e)
             return {"error": str(e)}
+
     
     def _build_personalized_schedule(self, curriculum: dict, goal_data: dict) -> dict:
         """Build schedule using preferred days and times"""

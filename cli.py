@@ -273,6 +273,7 @@ class LearnPathCLI:
         goal = result.get('goal', {})
         curriculum = result.get('curriculum', {})
         schedule = result.get('schedule', {})
+        resources = result.get('resources', {})
         
         print("\n" + "=" * 70)
         print("📋 YOUR LEARNING PATH SUMMARY")
@@ -290,6 +291,23 @@ class LearnPathCLI:
             print(f"   {module.get('module_number')}. {module.get('title')}")
         if len(curriculum.get('modules', [])) > 5:
             print(f"   ... and {len(curriculum.get('modules')) - 5} more")
+
+        print("\n📚 Recommended Resources:")
+        if not resources:
+            print("   No resources found.")
+        else:
+            for key, module_data in resources.items():
+                if key.startswith('module_') and 'resources' in module_data:
+                    print(f"\n  Module: {module_data.get('module')}")
+                    top_resource = module_data['resources'][0] if module_data['resources'] else None
+                    if top_resource:
+                        print(f"    • {top_resource.get('title')} ({top_resource.get('type')}) - {top_resource.get('source')}")
+                    else:
+                        print("    • No resources available for this module.")
+
+
+
+
     
     # Command: View Learning Paths
     
