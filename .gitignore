@@ -8,6 +8,7 @@
 .env
 *.env
 .env.*
+backend/.env
 
 # ============================================
 # User Data (Personal & Private)
@@ -157,3 +158,6 @@ test_*.json
 *.zip
 *.tar.gz
 *.rar
+
+backend/node_modules
+backend/logs

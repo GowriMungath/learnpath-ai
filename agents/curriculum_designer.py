@@ -8,6 +8,7 @@ Creates a logical learning path with prerequisites and milestones.
 from google import genai
 from dotenv import load_dotenv
 import os
+import sys
 import json
 from utils.logger import log_agent_action, log_milestone
 from tools.difficulty_estimator import estimate_difficulty
@@ -31,7 +32,7 @@ class CurriculumDesignerAgent:
             raise ValueError("GEMINI_API_KEY not found")
         
         self.client = genai.Client(api_key=api_key)
-        self.model_name = 'gemini-2.5-pro'
+        self.model_name = 'gemini-2.5-flash'
     
     @trace_agent_call("CurriculumDesigner", "design_curriculum")
     def design_curriculum(self, goal_data: dict) -> dict:
@@ -153,7 +154,7 @@ Return ONLY valid JSON, no markdown formatting."""
             return curriculum
             
         except Exception as e:
-            print(f"Error designing curriculum: {e}")
+            print(f"Error designing curriculum: {e}", file=sys.stderr) 
             # Return a basic fallback curriculum
             return self._create_fallback_curriculum(goal_data)
     

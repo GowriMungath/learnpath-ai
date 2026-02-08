@@ -9,6 +9,7 @@ from google import genai
 from dotenv import load_dotenv
 import os
 import json
+import sys
 from datetime import datetime, timedelta
 from utils.logger import log_agent_action, log_milestone
 from utils.observability import trace_agent_call
@@ -28,7 +29,7 @@ class ScheduleBuilderAgent:
             raise ValueError("GEMINI_API_KEY not found")
         
         self.client = genai.Client(api_key=api_key)
-        self.model_name = 'gemini-2.5-pro'
+        self.model_name = 'gemini-2.5-flash'
     
     @trace_agent_call("ScheduleBuilder", "build_schedule")
     def build_schedule(
@@ -57,16 +58,49 @@ class ScheduleBuilderAgent:
         if preferred_days is None:
             preferred_days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]
         
+        # Handle different curriculum data structures
+        skill = None
+        modules = []
+        total_modules = 0
+        
+        if isinstance(curriculum, dict):
+            # Check if curriculum is nested (curriculum.curriculum.skill)
+            if 'curriculum' in curriculum and isinstance(curriculum['curriculum'], dict):
+                nested_curriculum = curriculum['curriculum']
+                skill = nested_curriculum.get('skill')
+                modules = nested_curriculum.get('modules', [])
+                total_modules = nested_curriculum.get('total_modules', len(modules))
+            else:
+                # Try direct access
+                skill = curriculum.get('skill') or curriculum.get('subject') or curriculum.get('title')
+                modules = curriculum.get('modules', [])
+                total_modules = curriculum.get('total_modules', len(modules))
+        
+        # If skill is still None, try to extract from modules
+        if not skill and modules:
+            skill = modules[0].get('skill') if modules else "Unknown Subject"
+        
+        # Final fallback
+        if not skill:
+            skill = "Unknown Subject"
+        
         system_prompt = """You are a Schedule Builder Agent that creates realistic,
-sustainable study schedules.
+sustainable study schedules for ANY subject or programming language.
+
+CRITICAL: Always use the EXACT subject/skill provided in the user input. 
+Never default to Python or any other language unless specifically requested.
 
 Create a weekly schedule that:
-1. Distributes study time across the week
-2. Includes specific activities for each session
-3. Balances learning new content with practice and review
-4. Includes breaks and rest days
-5. Aligns with the curriculum modules
-6. Is realistic and sustainable
+1. Uses the SPECIFIC subject/skill mentioned (C++, JavaScript, Data Science, etc.)
+2. References actual module titles and topics from the curriculum
+3. Distributes study time across the week appropriately
+4. Includes specific activities for each session using the provided curriculum
+5. Balances learning new content with practice and review
+6. Includes breaks and rest days
+7. Is realistic and sustainable
+8. Progresses through the curriculum modules in logical order
+
+ALWAYS ensure activities mention the specific subject being studied, not generic terms.
 
 Return JSON with this structure:
 {
@@ -79,8 +113,8 @@ Return JSON with this structure:
         {
           "time": "evening",
           "duration_hours": 2,
-          "activity": "Learn Python basics",
-          "module": "Module 1",
+          "activity": "Learn [SPECIFIC SUBJECT] [specific topic from curriculum]",
+          "module": "Module X: [actual module title]",
           "type": "learning/practice/review/project"
         }
       ]
@@ -97,21 +131,57 @@ Return JSON with this structure:
         # Calculate sessions per week
         sessions_per_week = max(1, hours_per_week // session_length)
         
-        prompt = f"""Create a weekly study schedule:
+        # Extract detailed module information
+        modules_detail = []
+        estimated_total_hours = "Not specified"
+        
+        # Get estimated total hours from the right place
+        if 'curriculum' in curriculum and isinstance(curriculum['curriculum'], dict):
+            estimated_total_hours = curriculum['curriculum'].get('estimated_total_hours', 'Not specified')
+        else:
+            estimated_total_hours = curriculum.get('estimated_total_hours', 'Not specified')
+        
+        for m in modules:
+            module_info = {
+                'number': m.get('module_number'),
+                'title': m.get('title'),
+                'description': m.get('description'),
+                'hours': m.get('estimated_hours'),
+                'topics': [topic.get('topic') for topic in m.get('topics', [])]
+            }
+            modules_detail.append(module_info)
+        
+        prompt = f"""Create a weekly study schedule for learning {skill}.
 
-Curriculum: {curriculum.get('skill')}
-Total Modules: {curriculum.get('total_modules')}
-Available Hours/Week: {hours_per_week}
-Preferred Session Length: {session_length} hours
-Preferred Days: {', '.join(preferred_days)}
-Sessions per Week: {sessions_per_week}
+IMPORTANT: This schedule is specifically for {skill}, NOT Python or any other language.
 
-Modules to cover:
-{json.dumps([{'number': m.get('module_number'), 'title': m.get('title'), 'hours': m.get('estimated_hours')} for m in curriculum.get('modules', [])], indent=2)}
+Curriculum Details:
+- Subject: {skill}
+- Total Modules: {total_modules}
+- Estimated Total Hours: {estimated_total_hours}
 
-Create a balanced weekly schedule that progresses through the curriculum logically.
-Include time for learning, practice, review, and projects.
-Return ONLY valid JSON."""
+Available Time:
+- Hours per Week: {hours_per_week}
+- Session Length: {session_length} hours
+- Preferred Days: {', '.join(preferred_days)}
+- Sessions per Week: {sessions_per_week}
+
+Detailed Modules to Schedule:
+{json.dumps(modules_detail, indent=2)}
+
+REQUIREMENTS:
+1. Create activities that are SPECIFIC to {skill}
+2. Use the actual module titles and topics from above
+3. Progress through modules logically (Module 1 → Module 2 → etc.)
+4. Include specific {skill} concepts, not generic programming
+5. Balance learning new concepts, practicing, and reviewing
+
+Example activity format for {skill}:
+- "Learn {skill} [specific topic from modules]"
+- "Practice {skill} [specific skill from modules]"
+- "Review {skill} [specific concepts from modules]"
+
+Return ONLY valid JSON with the exact structure specified in the system prompt."""
 
         try:
             response = self.client.models.generate_content(
@@ -134,7 +204,7 @@ Return ONLY valid JSON."""
             schedule = json.loads(response_text)
             
             # Add metadata
-            schedule['curriculum'] = curriculum.get('skill')
+            schedule['curriculum'] = skill
             schedule['created_date'] = datetime.now().strftime('%Y-%m-%d')
             schedule['session_length'] = session_length
             
@@ -143,10 +213,10 @@ Return ONLY valid JSON."""
             return schedule
             
         except Exception as e:
-            print(f"Error building schedule: {e}")
-            return self._create_fallback_schedule(hours_per_week, session_length, curriculum)
+            print(f"Error building schedule: {e}", file=sys.stderr)
+            return self._create_fallback_schedule(hours_per_week, session_length, skill)
     
-    def _create_fallback_schedule(self, hours_per_week: int, session_length: int, curriculum: dict) -> dict:
+    def _create_fallback_schedule(self, hours_per_week: int, session_length: int, skill: str) -> dict:
         """Create a basic schedule if API fails"""
         sessions = hours_per_week // session_length
         
@@ -159,11 +229,31 @@ Return ONLY valid JSON."""
                     "sessions": [{
                         "time": "evening",
                         "duration_hours": session_length,
-                        "activity": "Study session",
+                        "activity": f"Study {skill} fundamentals",
+                        "module": "Module 1",
                         "type": "learning"
+                    }]
+                },
+                {
+                    "day": "Tuesday",
+                    "sessions": [{
+                        "time": "evening",
+                        "duration_hours": session_length,
+                        "activity": f"Practice {skill} exercises",
+                        "module": "Module 1",
+                        "type": "practice"
                     }]
                 }
             ],
+            "weekly_breakdown": {
+                "learning_hours": session_length,
+                "practice_hours": session_length,
+                "review_hours": 0,
+                "project_hours": 0
+            },
+            "curriculum": skill,
+            "created_date": datetime.now().strftime('%Y-%m-%d'),
+            "session_length": session_length,
             "error": "Used fallback schedule"
         }
     

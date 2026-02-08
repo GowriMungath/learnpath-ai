@@ -2,6 +2,10 @@
 
 An intelligent multi-agent system that creates personalized learning paths using Google's Gemini AI.
 
+## DEMO:
+https://github.com/user-attachments/assets/295c9d92-57e5-4d6e-9733-92a908577a99
+
+
 
 ## Problem Statement
 
@@ -126,7 +130,7 @@ python cli.py
 ## 🛠 Technologies Used
 
 **Core Framework**
-- Google gemini-2.5-pro - LLM for agent intelligence
+- Google gemini-2.5-flash - LLM for agent intelligence
 - Python 3.10+ - Primary language
 
 **Key Libraries**

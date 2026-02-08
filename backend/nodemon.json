@@ -1,0 +1,27 @@
+{
+  "ignore": [
+    "*.log",
+    "*.txt",
+    "*.pyc",
+    "*.py",
+    "node_modules/*",
+    "../*.py",
+    "../agents/*",
+    "../memory/*",
+    "../tools/*",
+    "../utils/*",
+    "../__pycache__/*",
+    "../**/__pycache__/*",
+    "../.env"
+  ],
+  "delay": 2000,
+  "watch": [
+    "*.js",
+    "controllers/*",
+    "routes/*",
+    "services/*",
+    "models/*",
+    "middleware/*",
+    "config/*"
+  ]
+}

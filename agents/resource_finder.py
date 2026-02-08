@@ -7,6 +7,7 @@ Uses web search and quality scoring to recommend best resources.
 
 from google import genai
 from dotenv import load_dotenv
+import sys
 import os
 import json
 from utils.logger import log_agent_action, log_milestone
@@ -29,56 +30,68 @@ class ResourceFinderAgent:
             raise ValueError("GEMINI_API_KEY not found")
         
         self.client = genai.Client(api_key=api_key)
-        self.model_name = 'gemini-2.5-pro'
+        self.model_name = 'gemini-2.5-flash'
     
     @trace_agent_call("ResourceFinder", "find_resources")
-    def find_resources(self, module: dict, learning_style: str = "mixed") -> dict:
+    def find_resources(self, data: dict) -> dict:
         """
-        Find resources for a specific module.
+        Find resources based on curriculum or skill.
         
         Args:
-            module (dict): Module information from curriculum
-            learning_style (str): Preferred learning style
+            data (dict): Contains curriculum or skill information
             
         Returns:
             dict: Curated list of resources with scores
         """
         
+        # Extract skill name from various possible locations
+        skill = None
+        if 'skill' in data:
+            skill = data['skill']
+        elif 'curriculum' in data:
+            if isinstance(data['curriculum'], list) and len(data['curriculum']) > 0:
+                skill = data['curriculum'][0].get('skill', 'Unknown')
+            elif isinstance(data['curriculum'], dict):
+                skill = data['curriculum'].get('skill', 'Unknown')
+        
+        if not skill:
+            skill = 'Unknown'
+        
+        learning_style = data.get('learningStyle', 'mixed')
+        
         log_agent_action("ResourceFinder", "Finding resources", 
-                        {"module": module.get("title")})
+                        {"skill": skill})
         
         system_prompt = """You are a Resource Finder Agent that recommends 
-high-quality learning resources.
+    high-quality learning resources.
 
-Based on the module content and user's learning style, suggest 5-7 specific 
-learning resources. For each resource, provide:
-- title: Resource name
-- source: Platform/website (e.g., Coursera, YouTube, FreeCodeCamp)
-- type: course/tutorial/article/video/book/documentation
-- description: Brief description (1-2 sentences)
-- url_hint: What to search for (not actual URL)
-- year: Publication year (2023 or 2024 preferred)
-- has_exercises: true/false
-- is_free: true/false
-- difficulty: beginner/intermediate/advanced
+    Based on the skill and user's learning style, suggest 5-7 specific 
+    learning resources. For each resource, provide:
+    - title: Resource name
+    - source: Platform/website (e.g., Coursera, YouTube, FreeCodeCamp)
+    - type: course/tutorial/article/video/book/documentation
+    - description: Brief description (1-2 sentences)
+    - url_hint: What to search for (not actual URL)
+    - year: Publication year (2023 or 2024 preferred)
+    - has_exercises: true/false
+    - is_free: true/false
+    - difficulty: beginner/intermediate/advanced
 
-Prioritize:
-- Recent resources (2023-2024)
-- Reputable platforms
-- Resources matching the learning style
-- Free resources when possible
-- Resources with hands-on practice
+    Prioritize:
+    - Recent resources (2023-2024)
+    - Reputable platforms
+    - Resources matching the learning style
+    - Free resources when possible
+    - Resources with hands-on practice
 
-Return ONLY valid JSON array of resources, no markdown."""
+    Return ONLY valid JSON array of resources, no markdown."""
 
-        prompt = f"""Find learning resources for this module:
+        prompt = f"""Find learning resources for:
 
-Module: {module.get('title')}
-Description: {module.get('description')}
-Topics: {', '.join([t['topic'] for t in module.get('topics', [])])}
-Learning Style: {learning_style}
+    Skill: {skill}
+    Learning Style: {learning_style}
 
-Suggest 5-7 high-quality resources that cover these topics."""
+    Suggest 5-7 high-quality resources specifically for learning {skill}."""
 
         try:
             response = self.client.models.generate_content(
@@ -98,11 +111,11 @@ Suggest 5-7 high-quality resources that cover these topics."""
             elif response_text.startswith('```'):
                 response_text = response_text.split('```')[1].split('```')[0].strip()
             
-            resources = json.loads(response_text)
+            resources_list = json.loads(response_text)
             
             # Score each resource
             scored_resources = []
-            for resource in resources:
+            for resource in resources_list:
                 scored = score_resource(
                     title=resource.get('title', ''),
                     source=resource.get('source', ''),
@@ -112,7 +125,6 @@ Suggest 5-7 high-quality resources that cover these topics."""
                     has_exercises=resource.get('has_exercises', False),
                     is_free=resource.get('is_free', True)
                 )
-                # Merge original data with score
                 resource['quality_score'] = scored['score']
                 resource['quality_tier'] = scored['quality_tier']
                 resource['recommendation'] = scored['recommendation']
@@ -122,19 +134,19 @@ Suggest 5-7 high-quality resources that cover these topics."""
             scored_resources.sort(key=lambda x: x['quality_score'], reverse=True)
             
             result = {
-                "module": module.get('title'),
+                "module": None,
                 "resources": scored_resources,
                 "total_found": len(scored_resources),
                 "high_quality_count": len([r for r in scored_resources if r['quality_score'] >= 7])
             }
             
-            log_milestone(f"Found {len(scored_resources)} resources for {module.get('title')}")
+            log_milestone(f"Found {len(scored_resources)} resources for {skill}")
             
             return result
             
         except Exception as e:
-            print(f"Error finding resources: {e}")
-            return self._create_fallback_resources(module)
+            print(f"Error finding resources: {e}", file=sys.stderr)
+            return self._create_fallback_resources({"title": skill})
     
     def _create_fallback_resources(self, module: dict) -> dict:
         """Create fallback resources if API fails"""

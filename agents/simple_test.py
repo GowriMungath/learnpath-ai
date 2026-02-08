@@ -11,7 +11,7 @@ client = genai.Client(api_key=api_key)
 
 # Test simple prompt
 response = client.models.generate_content(
-    model='gemini-2.5-pro',
+    model='gemini-2.5-flash',
     contents='Say hello and confirm you are working!'
 )
 

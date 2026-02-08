@@ -8,6 +8,7 @@ to understand what they want to learn and how they prefer to learn it.
 from google import genai
 from dotenv import load_dotenv
 import os
+import sys
 import json
 from utils.observability import trace_agent_call
 
@@ -28,7 +29,7 @@ class GoalAnalyzerAgent:
             raise ValueError("GEMINI_API_KEY not found in environment variables")
         
         self.client = genai.Client(api_key=api_key)
-        self.model_name = 'gemini-2.5-pro'
+        self.model_name = 'gemini-2.5-flash'
 
     @trace_agent_call("GoalAnalyzer", "analyze_goal")
     def analyze_goal(self, user_input):
@@ -94,8 +95,8 @@ Provide your analysis in valid JSON format."""
             return analysis
             
         except json.JSONDecodeError as e:
-            print(f"Error parsing JSON response: {e}")
-            print(f"Raw response: {response_text}")
+            print(f"Error parsing JSON response: {e}", file=sys.stderr)  
+            print(f"Raw response: {response_text}", file=sys.stderr)     
             # Return a basic structure if parsing fails
             return {
                 "skill": "unknown",
